@@ -14,7 +14,7 @@ namespace StolenGoodsFilter
     [BepInPlugin(Id, "Stolen Goods Filter", Version)]
     public sealed class Plugin : BaseUnityPlugin
     {
-        public const string Id = "gharkz.stolengoodsfilter", Version = "1.1.3";
+        public const string Id = "gharkz.stolengoodsfilter", Version = "1.1.4";
         public const string SettingKey = Id + ".onlyStolen";
         private static readonly ConditionalWeakTable<Window.SaveData, Setting> Settings = new ConditionalWeakTable<Window.SaveData, Setting>();
         public enum StolenMode { Allow, Only, Reject }
