@@ -11,10 +11,10 @@ using Newtonsoft.Json.Serialization;
 
 namespace StolenGoodsFilter
 {
-    [BepInPlugin(Id, "Stolen Goods Filter", "1.1.2")]
+    [BepInPlugin(Id, "Stolen Goods Filter", Version)]
     public sealed class Plugin : BaseUnityPlugin
     {
-        public const string Id = "gharkz.stolengoodsfilter";
+        public const string Id = "gharkz.stolengoodsfilter", Version = "1.1.3";
         public const string SettingKey = Id + ".onlyStolen";
         private static readonly ConditionalWeakTable<Window.SaveData, Setting> Settings = new ConditionalWeakTable<Window.SaveData, Setting>();
         public enum StolenMode { Allow, Only, Reject }
@@ -25,8 +25,9 @@ namespace StolenGoodsFilter
 
         private void Awake()
         {
+            Support.BugReport.Init("Stolen Goods Filter", Id, Version, Id, () => new[] { "Installed: " + Installed + ", routing paths: " + RoutingPatchCount + " (expected 3)" });
             try { Install(); Logger.LogInfo("Stolen Goods Filter active; routing paths=" + RoutingPatchCount); }
-            catch (Exception e) { Logger.LogError("Stolen Goods Filter disabled: " + e); }
+            catch (Exception e) { Logger.LogError("Stolen Goods Filter disabled: " + e); Support.BugReport.Note(e); }
         }
 
         public static StolenMode GetMode(Window.SaveData data)

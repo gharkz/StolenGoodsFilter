@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <Version>1.1.2</Version>
+    <Version>1.1.3</Version>
     <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
   </PropertyGroup>
   <ItemGroup>
@@ -16,5 +16,11 @@
     <Reference Include="Newtonsoft.Json"><HintPath>$(ElinDir)\Elin_Data\Managed\Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine.CoreModule"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(ElinDir)\Elin_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Plugins.Modding"><HintPath>$(ElinDir)\Elin_Data\Managed\Plugins.Modding.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Plugins.Sound"><HintPath>$(ElinDir)\Elin_Data\Managed\Plugins.Sound.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
 </Project>

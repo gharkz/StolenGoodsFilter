@@ -7,8 +7,7 @@
   <loadPriority>100</loadPriority>
   <tags>General,QoL,Utility,english,japanese,schinese</tags>
   <visibility>Private</visibility>
-  <description>
-[quote]
+  <description>[quote]
 Tired of picking stolen loot out of your bags before selling it to the thieves' guild for contribution points?
 
 Give your plunder a bag of its own - or keep it out of your other containers. Works with both carried containers and containers at your base.
@@ -22,7 +21,11 @@ Give your stolen-loot bag higher priority to fill it first. Your existing catego
 
 Manual transfers are unchanged. No other mods required. English, Japanese and Simplified Chinese supported.
 
+Disclosure: I used Codex (AI) as a coding and translation assistant while building this mod. The Workshop preview image was also made with Codex's help. The design, testing and final decisions are my own.
+
 Source: https://github.com/gharkz/StolenGoodsFilter
+
+Found a problem? System menu > Mod > Bug reports > Stolen Goods Filter: copy the report and post it at https://github.com/gharkz/elin-mods-support/issues
 [/quote]
 
 [quote]
@@ -39,7 +42,11 @@ Source: https://github.com/gharkz/StolenGoodsFilter
 
 手動での移動には影響しません。他のMODは不要です。英語・日本語・簡体字中国語に対応。
 
+開示: このModの制作では、コーディングと翻訳の補助にCodex(AI)を使用しました。ワークショップのプレビュー画像もCodexの補助で作成しました。設計・テスト・最終判断は私自身が行いました。
+
 ソースコード: https://github.com/gharkz/StolenGoodsFilter
+
+不具合の報告: システムメニュー > Mod > Bug reports > Stolen Goods Filter でレポートをコピーし、https://github.com/gharkz/elin-mods-support/issues に投稿してください。
 [/quote]
 
 [quote]
@@ -56,8 +63,11 @@ Source: https://github.com/gharkz/StolenGoodsFilter
 
 不影响手动转移物品。无需其他模组。支持英语、日语和简体中文。
 
+说明: 制作本模组时，我使用了Codex(AI)作为编程与翻译助手。创意工坊预览图也是在Codex的协助下制作的。设计、测试与最终决定均由我本人完成。
+
 源代码: https://github.com/gharkz/StolenGoodsFilter
-[/quote]
-  </description>
+
+问题反馈: 系统菜单 > Mod > Bug reports > Stolen Goods Filter,复制报告后发布到 https://github.com/gharkz/elin-mods-support/issues 。
+[/quote]</description>
   <builtin>false</builtin>
 </Meta>
